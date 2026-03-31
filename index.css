@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
+  height: 100vh;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("public/picasso.webp");
+
+  background-size: 60%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bg {
+  position: relative;
+  width: 43.5vw;
+  height: 79.5vh;
+  background-color: transparent;
+  border: solid 0.5vw rgb(0, 0, 0);
+}
+
+.one {
+  position: absolute;
+  top: 2.4vh;
+  left: 0;
+  width: 9vw;
+  height: 12.5vh;
+  background-color: rgb(171, 3, 3);
+  z-index: 3;
+}
+.to {
+  position: absolute;
+  top: 14vh;
+  left: 0;
+  width: 10.9vw;
+  height: 25.7vh;
+  border-radius: 0px 70px 155px 0px;
+  background-image: linear-gradient(
+    to left,
+    rgb(213, 213, 0),
+    rgb(165, 132, 0)
+  );
+  transform: rotate(deg);
+  z-index: 3;
+}
+.three {
+  position: absolute;
+  top: 11vh;
+  left: 1.5vw;
+  width: 10.3vw;
+  height: 38.4vh;
+  border-radius: 0px 190px 0px 80px;
+  background-image: linear-gradient(
+    to top,
+    rgb(0, 0, 0),
+    rgb(82, 82, 82),
+    black
+  );
+  transform: rotate(17deg);
+  overflow: hidden;
+  z-index: 2;
+}
+.four {
+  position: absolute;
+  top: 44vh;
+  left: 0;
+  width: 8.3vw;
+  height: 34.4vh;
+  background-color: rgb(168, 4, 4);
+  z-index: 2;
+}
+.five {
+  position: absolute;
+  top: 0vh;
+  left: 9.15vw;
+  width: 7.6vw;
+  height: 50.5vh;
+  border-radius: 0px 0px 12px 20px;
+  background-color: rgba(162, 162, 162, 0.443);
+  z-index: 1;
+}
+.six {
+  position: absolute;
+  top: 40.5vh;
+  left: 7.2vw;
+  width: 8.5vw;
+  height: 6.5vh;
+  border-radius: 40px 0px 0px 100px;
+  background-color: rgba(162, 162, 162, 0.5);
+  rotate: -62deg;
+  z-index: 2;
+}
+.seven {
+  position: absolute;
+  top: 50.6vh;
+  left: 5.45vw;
+  width: 8.5vw;
+  height: 10.5vh;
+  border-radius: 0px 10px 42px 0px;
+  background-color: rgba(0, 0, 0, 0);
+  rotate: -61deg;
+  z-index: 0;
+}
+.eight {
+  position: absolute;
+  top: 40.67vh;
+  left: 12.5vw;
+  width: 6.4vw;
+  height: 10.5vh;
+  border-bottom-left-radius: 95% 30px;
+  border-bottom-right-radius: 95% 8px;
+  background-color: rgba(0, 0, 0, 0);
+  z-index: 0;
+}
+.nine {
+  position: absolute;
+  top: 47.67vh;
+  left: 12.5vw;
+  width: 3.3vw;
+  height: 2vh;
+  border-top-left-radius: 95% 30px;
+  border-top-right-radius: 95% 8px;
+  background-color: rgba(0, 0, 0, 0.456);
+  z-index: 3;
+}
